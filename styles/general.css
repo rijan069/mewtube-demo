@@ -18,7 +18,3 @@ a {
   font-size: inherit;
   font-weight: inherit;
 }
-.video-card a {
-  text-decoration: none;
-  color: #0f0f0f; /* or inherit for dark mode */
-}
